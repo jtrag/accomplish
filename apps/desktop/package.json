@@ -72,7 +72,7 @@
     "typescript": "^5.7.2",
     "vite": "^6.0.6",
     "vite-plugin-electron": "^0.29.0",
-    "vitest": "^4.0.17"
+    "vitest": "^4.1.0"
   },
   "optionalDependencies": {
     "opencode-darwin-arm64": "1.2.6",
